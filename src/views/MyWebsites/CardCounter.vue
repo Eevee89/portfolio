@@ -3,7 +3,7 @@
         <ion-content class="ion-padding">
         
         <div class="project-header">
-            <h1>Blind Test</h1>
+            <h1>Compteur de points</h1>
             <ion-badge color="warning">En cours</ion-badge>
             <p class="ion-text-uppercase">Projet perso - 2026/2027</p>
         </div>
